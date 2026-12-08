@@ -2,6 +2,9 @@
 name = "tsun-player"
 version = "0.1.0"
 edition = "2024"
+description = "A terminal music player written in Rust"
+license = "Apache-2.0"
+repository = "https://github.com/139167/TsunPlayer"
 
 [dependencies]
 rodio = { version = "0.19", features = ["symphonia-all"] }

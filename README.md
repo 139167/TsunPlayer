@@ -92,3 +92,7 @@ Tsun Player/
 - No ID3/FLAC metadata: track titles come from file names.
 - The playlist and volume are not persisted between runs.
 - The browser does not show files that lack a recognised audio extension.
+
+## License
+
+Released under the [Apache License 2.0](LICENSE).
